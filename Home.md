@@ -11,7 +11,7 @@
 ### 아티클
 
 #### 아티클 생성
-**POST /Articles**
+**POST /articles**
 
 input
 * memberId (`Number`): 사용자 Id (임시적으로 필요해요. 곧 Member 관련 로직 업데이트하면 뺄 수 있습니다)

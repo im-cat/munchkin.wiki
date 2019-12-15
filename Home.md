@@ -14,11 +14,11 @@
 **POST /Articles**
 
 input
-* memberId (`Number`): 사용자 Id (임시적으로 필요해요. 곧 Member 관련 로직 업데이트하면 뺄 수 있습니다.),
+* memberId (`Number`): 사용자 Id (임시적으로 필요해요. 곧 Member 관련 로직 업데이트하면 뺄 수 있습니다)
 * title (`String`): 제목
 * mainText (`String`): 본문
-* letterNumber (`Number`): 글자 수 조건 (default 50)
-* finishCondition (`Number`): 글 완료 조건 (default 50)
+* letterNumber (`Number`): 글자 수 조건 (optional > default 50)
+* finishCondition (`Number`): 글 완료 조건 (optional > default 50)
 * tags (`Array`): 해시태그 (5개 이하)
 
 ```

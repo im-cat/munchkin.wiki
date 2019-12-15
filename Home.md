@@ -10,7 +10,9 @@
 * 멤버(Member)
 
 ### 인증
-** POST /auth**
+
+#### 로그인
+**POST /auth**
 
 input
 * id (`String`): apple login 후 취득한 고유 식별자

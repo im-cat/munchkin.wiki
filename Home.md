@@ -5,8 +5,26 @@
 
 ## Index
 
+* 인증(Auth)
 * 아티클(Article)
 * 멤버(Member)
+
+### 인증
+** POST /auth**
+
+input
+* id (`String`): apple login 후 취득한 고유 식별자
+
+output
+
+```
+{
+    "status": "success",
+    "data": {
+        "token": "eyXVCJ9.eyJpZCI1fQ.02g"
+    }
+}
+```
 
 ### 아티클
 
@@ -14,7 +32,6 @@
 **POST /articles**
 
 input
-* memberId (`Number`): 사용자 Id (임시적으로 필요해요. 곧 Member 관련 로직 업데이트하면 뺄 수 있습니다)
 * title (`String`): 제목
 * mainText (`String`): 본문
 * letterNumber (`Number`): 글자 수 조건 (optional > default 50)
@@ -23,7 +40,6 @@ input
 
 ```
 {
-	"memberId": 1,
 	"title": "테스트 제목",
 	"mainText": "테스트 본문 입니다",
 	"letterNumber": 50,

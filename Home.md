@@ -124,7 +124,7 @@ input
 * articleId (`Number`): 아티클 아이디
 * content (`String`): 본문
 * parentContentId (`Number`): 부모 콘텐츠 아이디
-	* 최상위 콘텐츠일 경우 없이 보내거나 값 0으로 요청
+	* 최상위 콘텐츠일 경우 없이 보내거나 값 0으로 세팅해서 요청
 
 ```
 {

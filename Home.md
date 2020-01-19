@@ -1,7 +1,7 @@
 ## MUNCHKIN API
 
 ### HOST
-* dev: http://localhost:9000
+* dev: http://localhost:9002
 
 ## Index
 
@@ -55,14 +55,20 @@ output
 {
     "status": "success",
     "data": {
-        "articleId": 1,
+        "articleId": 8,
         "memberId": 1,
         "title": "테스트 제목",
         "mainText": "테스트 본문 입니다",
         "letterNumber": 50,
-        "finishCondition": 10,
-        "updatedAt": "2019-12-15T04:12:43.800Z",
-        "createdAt": "2019-12-15T04:12:43.800Z"
+        "finishCondition": "10",
+        "tags": [
+            "테스트1",
+            "테스트3",
+            "테스트4",
+            "테스트5"
+        ],
+        "createdAt": "2020-01-19T06:37:37.449Z",
+        "updatedAt": "2020-01-19T06:37:37.449Z"
     }
 }
 ```

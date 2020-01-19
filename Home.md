@@ -12,8 +12,8 @@
 
 * 인증(Auth)
 * 멤버(Member)
-* 아티클(Article)
-* 컨텐츠(Content)
+* 아티클(Article) : 릴레이 본문
+* 컨텐츠(Content) : 릴레이 내용들
 
 ### 인증
 

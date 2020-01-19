@@ -11,8 +11,9 @@
 ## Index
 
 * 인증(Auth)
-* 아티클(Article)
 * 멤버(Member)
+* 아티클(Article)
+* 컨텐츠(Content)
 
 ### 인증
 
@@ -110,6 +111,41 @@ output
         "total": 8,
         "start": 0,
         "count": 10
+    }
+}
+```
+
+### 콘텐츠
+
+#### 콘텐츠 생성
+**POST /contents**
+
+input
+* articleId (`Number`): 아티클 아이디
+* content (`String`): 본문
+* parentContentId (`Number`): 부모 콘텐츠 아이디
+	* 최상위 콘텐츠일 경우 없이 보내거나 값 0으로 요청
+
+```
+{
+	"articleId": 1,
+	"parentContentId": 0,
+	"content": "블라블라"
+}
+```
+
+output
+```
+{
+    "status": "success",
+    "data": {
+        "contentId": 2,
+        "articleId": 1,
+        "memberId": 1,
+        "parentContentId": 0,
+        "content": "블라블라",
+        "createdAt": "2020-01-19T12:09:31.344Z",
+        "updatedAt": "2020-01-19T12:09:31.344Z"
     }
 }
 ```

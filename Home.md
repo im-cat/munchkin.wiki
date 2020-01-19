@@ -3,6 +3,13 @@
 ### HOST
 * dev: http://localhost:9002
 
+### Request
+
+모든 요청은 Authorization 헤더를 가져야 하며 Bearer 타입의 인증이 필요합니다. 발급받은 access token 을 이용해주세요.
+
+- Host: http://localhost:9002
+- Request Header: Authorization: Bearer access_token
+
 ## Index
 
 * 인증(Auth)

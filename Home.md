@@ -77,3 +77,39 @@ output
     }
 }
 ```
+
+#### 아티클 목록 조회
+**GET /articles**
+
+input
+* type (`String`): 소팅 타입 (Enum ['view', 'wish'])
+* start (`Number`): paging (optional)
+* count (`Number`): paging (optional)
+
+e.g. /articles?type=view&start=0&count=0
+
+output
+
+```
+{
+    "status": "success",
+    "data": {
+        "items": [
+            {
+                "articleId": 2,
+                "memberId": 1,
+                "title": "테스트 제목",
+                "mainText": "테스트 본문 입니다",
+                "wishCount": 0,
+                "viewCount": 0,
+                "createdAt": "2020-01-19T06:16:25.000Z",
+                "updatedAt": "2020-01-19T06:16:25.000Z",
+                "deletedAt": null
+            },
+        ],
+        "total": 8,
+        "start": 0,
+        "count": 10
+    }
+}
+```

@@ -86,7 +86,7 @@ input
 * start (`Number`): paging (optional)
 * count (`Number`): paging (optional)
 
-e.g. /articles?type=view&start=0&count=0
+e.g. /articles?type=view&start=0&count=10
 
 output
 

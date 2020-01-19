@@ -82,7 +82,7 @@ output
 **GET /articles**
 
 input
-* type (`Enum ['view', 'wish']`): 소팅 타입
+* type (`Enum ['view', 'wish', 'finish']`): 소팅 타입
 * start (`Number`): paging (optional)
 * count (`Number`): paging (optional)
 

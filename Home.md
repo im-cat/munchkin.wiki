@@ -63,7 +63,8 @@ _input_
 }
 ```
 
-output
+_output_
+
 ```
 {
     "status": "success",
@@ -90,14 +91,17 @@ output
 ### 아티클 목록 조회
 **GET /articles**
 
-input
-* type (`Enum ['view', 'wish', 'finish']`): 소팅 타입
-* start (`Number`): paging (optional)
-* count (`Number`): paging (optional)
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| type                 | String  | `true`   | 소팅 타입(`Enum ['view', 'wish', 'finish']`) |  
+| start                | Integer |          | paging                          |
+| count                | Integer |          | paging                          |
 
 e.g. /articles?type=view&start=0&count=10
 
-output
+_output_
 
 ```
 {

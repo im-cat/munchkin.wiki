@@ -155,6 +155,33 @@ _output_
 ### 아티클 삭제
 **DELETE /articles/:articleId**
 
+### 아티클 좋아요
+**POST /articles/:articleId/wish**
+
+_output_
+
+좋아요(추가)
+
+```
+{
+  "status": "success",
+  "data": {
+    "created": true
+  }
+}
+```
+
+좋아요 취소(삭제)
+
+```
+{
+  "status": "success",
+  "data": {
+    "deleted": true
+  }
+}
+```
+
 ## 콘텐츠
 
 ### 콘텐츠 생성

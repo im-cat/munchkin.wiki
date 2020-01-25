@@ -336,6 +336,8 @@ _output_
 }
 ```
 
+### 콘텐츠 삭제
+**DELETE /contents/:contentId**
 
 ### 콘텐츠 신고
 **POST /contents/report**

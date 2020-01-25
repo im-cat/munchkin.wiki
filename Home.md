@@ -95,11 +95,13 @@ _input_
 
 | Parameter            | Type    | Required | Description                     |
 | -------------------- | ------- | -------- | ------------------------------- |
-| type                 | String  | `true`   | 소팅 타입(`Enum ['view', 'wish', 'finish']`) |  
+| type                 | String  |          | 소팅 타입(`Enum ['view', 'wish', 'finish']`) |  
+| memberId             | String  |          | 멤버 아이디                        |  
 | start                | Integer |          | paging                          |
 | count                | Integer |          | paging                          |
 
-e.g. /articles?type=view&start=0&count=10
+e.g. /articles?type=view&start=0&count=10 // main view
+e.g. /articles?memberId=1&start=0&count=10 // 특정 사용자가 작성한 글 확인
 
 _output_
 

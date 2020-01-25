@@ -152,6 +152,9 @@ _output_
 }
 ```
 
+### 아티클 삭제
+**DELETE /articles/:articleId**
+
 ## 콘텐츠
 
 ### 콘텐츠 생성

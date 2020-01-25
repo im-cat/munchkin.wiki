@@ -127,6 +127,31 @@ _output_
 }
 ```
 
+### 아티클 상세 조회
+**GET /articles/:articleId**
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "articleId": 1,
+        "memberId": 1,
+        "title": "테스트 제목",
+        "mainText": "테스트 본문 입니다",
+        "letterNumber": 50,
+        "finishCondition": 1,
+        "isFinish": 0,
+        "wishCount": 0,
+        "viewCount": 15,
+        "createdAt": "2020-01-25T06:20:23.000Z",
+        "updatedAt": "2020-01-25T06:20:23.000Z",
+        "deletedAt": null
+    }
+}
+```
+
 ## 콘텐츠
 
 ### 콘텐츠 생성

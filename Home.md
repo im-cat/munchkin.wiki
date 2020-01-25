@@ -97,8 +97,8 @@ _input_
 | -------------------- | ------- | -------- | ------------------------------- |
 | type                 | String  |          | 소팅 타입(`Enum ['view', 'wish', 'finish']`) |  
 | memberId             | String  |          | 멤버 아이디                        |  
-| start                | Integer |          | paging                          |
-| count                | Integer |          | paging                          |
+| start                | Integer |          | paging (default 0)              |
+| count                | Integer |          | paging (default 10)             |
 
 e.g. /articles?type=view&start=0&count=10 // main view
 e.g. /articles?memberId=1&start=0&count=10 // 특정 사용자가 작성한 글 확인

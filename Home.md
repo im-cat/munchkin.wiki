@@ -233,3 +233,24 @@ _output_
     }
 }
 ```
+
+### 콘텐츠 신고
+**POST /contents/report**
+
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| articleId            | Integer | `true`   | 아티클 아이디                      |  
+| contentId            | Integer | `true`   | 콘텐츠 아이디                      |
+| text                 | String  | `true`   | 신고 내용                         |
+
+```
+{
+	"articleId": 1,
+	"contentId": 1,
+	"text": "신고합니다."
+}
+```
+
+_output_ : empty

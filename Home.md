@@ -154,13 +154,27 @@ _output_
 {
     "status": "success",
     "data": {
-        "contentId": 2,
+        "contentId": 21,
         "articleId": 1,
         "memberId": 1,
+        "member": {
+            "memberId": 1,
+            "loginId": "test2",
+            "nickname": "준",
+            "loginService": "apple",
+            "age": null,
+            "gender": null,
+            "icon": null,
+            "role": "member",
+            "disabled": 0,
+            "createdAt": "2020-01-25T04:24:04.000Z",
+            "updatedAt": "2020-01-25T04:24:04.000Z",
+            "deletedAt": null
+        },
         "parentContentId": 0,
-        "content": "블라블라",
-        "createdAt": "2020-01-19T12:09:31.344Z",
-        "updatedAt": "2020-01-19T12:09:31.344Z"
+        "content": "블라블라블라블라블라",
+        "createdAt": "2020-01-25T05:20:15.371Z",
+        "updatedAt": "2020-01-25T05:20:15.371Z"
     }
 }
 ```

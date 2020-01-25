@@ -40,7 +40,7 @@ output
 **POST /articles**
 
 input
-* title (`String`): 제목
+* title (`String`): 제목 `[required: true]`
 * mainText (`String`): 본문
 * letterNumber (`Number`): 글자 수 조건 (optional > default 50)
 * finishCondition (`Number`): 글 완료 조건 (optional > default 50)

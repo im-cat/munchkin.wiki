@@ -43,12 +43,15 @@ _output_
 ### 아티클 생성
 **POST /articles**
 
-input
-* title (`String`): 제목 `[required: true]`
-* mainText (`String`): 본문 `[required: true]`
-* letterNumber (`Number`): 글자 수 조건 (optional > default 50) `[required: true]`
-* finishCondition (`Number`): 글 완료 조건 (optional > default 50) `[required: true]`
-* tags (`Array`): 해시태그 (5개 이하) `[required: true]`
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| title                | String  | `true`   | 제목                             |  
+| mainText             | String  | `true`   | 본문                             |  
+| letterNumber         | Integer |          | 글자 수 조건 (default 50)          |  
+| finishCondition      | Integer |          | 글 완료 조건 (default 50)          |  
+| tags                 | Array   | `true`   | 해시 태그 (5개 이하)                |  
 
 ```
 {
@@ -71,6 +74,7 @@ output
         "mainText": "테스트 본문 입니다",
         "letterNumber": 50,
         "finishCondition": "10",
+		"isFinish": 0,
         "tags": [
             "테스트1",
             "테스트3",

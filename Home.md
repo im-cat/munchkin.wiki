@@ -41,10 +41,10 @@ output
 
 input
 * title (`String`): 제목 `[required: true]`
-* mainText (`String`): 본문
-* letterNumber (`Number`): 글자 수 조건 (optional > default 50)
-* finishCondition (`Number`): 글 완료 조건 (optional > default 50)
-* tags (`Array`): 해시태그 (5개 이하)
+* mainText (`String`): 본문 `[required: true]`
+* letterNumber (`Number`): 글자 수 조건 (optional > default 50) `[required: true]`
+* finishCondition (`Number`): 글 완료 조건 (optional > default 50) `[required: true]`
+* tags (`Array`): 해시태그 (5개 이하) `[required: true]`
 
 ```
 {

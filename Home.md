@@ -289,6 +289,53 @@ _output_
 }
 ```
 
+### 콘텐츠 수정
+**PATCH /contents/:contentId**
+
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| content              | String  | `true`   | 본문                             |
+
+```
+{
+	"content": "abc"
+}
+```
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "contentId": 1,
+        "articleId": 1,
+        "memberId": 1,
+        "member": {
+            "memberId": 1,
+            "loginId": "test2",
+            "nickname": "",
+            "loginService": "apple",
+            "age": null,
+            "gender": null,
+            "icon": null,
+            "role": "member",
+            "disabled": 0,
+            "createdAt": "2020-01-25T09:10:20.000Z",
+            "updatedAt": "2020-01-25T09:10:20.000Z",
+            "deletedAt": null
+        },
+        "parentContentId": 0,
+        "content": "abc",
+        "createdAt": "2020-01-25T09:11:38.000Z",
+        "updatedAt": "2020-01-25T12:09:03.078Z",
+        "deletedAt": null
+    }
+}
+```
+
 
 ### 콘텐츠 신고
 **POST /contents/report**

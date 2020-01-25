@@ -193,7 +193,7 @@ _input_
 | -------------------- | ------- | -------- | ------------------------------- |
 | articleId            | Integer | `true`   | 아티클 아이디                      |  
 | content              | String  | `true`   | 본문                             |
-| parentContentId      | Integer | `true`   | 부모 콘텐츠 아이디(최상위 콘텐츠일 경우 없이 보내거나 값 0으로 세팅해서 요청) |
+| parentContentId      | Integer | `true`   | 부모 콘텐츠 아이디(최상위 콘텐츠일 경우 0으로 세팅해서 요청) |
 
 ```
 {
@@ -233,6 +233,60 @@ _output_
     }
 }
 ```
+
+### 콘텐츠 조회
+**GET /contents**
+
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| articleId            | Integer | `true`   | 아티클 아이디                      |  
+| parentContentId      | Integer | `true`   | 부모 콘텐츠 아이디 (페이지 첫 진입시는 0으로 요청)   |
+| start                | Integer |          | paging                          |
+| count                | Integer |          | paging                          |
+
+e.g. /contents?parentContentId=0&articleId=1&start=0&count=10
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "items": [
+            {
+                "contentId": 5,
+                "articleId": 1,
+                "memberId": 1,
+                "member": {
+                    "memberId": 1,
+                    "loginId": "test2",
+                    "nickname": "",
+                    "loginService": "apple",
+                    "age": null,
+                    "gender": null,
+                    "icon": null,
+                    "role": "member",
+                    "disabled": 0,
+                    "createdAt": "2020-01-25T09:10:20.000Z",
+                    "updatedAt": "2020-01-25T09:10:20.000Z",
+                    "deletedAt": null
+                },
+                "parentContentId": 2,
+                "content": "블라블라블라블라블라",
+                "createdAt": "2020-01-25T09:52:49.000Z",
+                "updatedAt": "2020-01-25T09:52:49.000Z",
+                "deletedAt": null
+            }
+        ],
+        "total": 1,
+        "start": 0,
+        "count": 10
+    }
+}
+```
+
 
 ### 콘텐츠 신고
 **POST /contents/report**

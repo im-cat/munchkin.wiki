@@ -20,10 +20,14 @@
 ### 로그인
 **POST /auth**
 
-input
-* id (`String`): apple login 후 취득한 고유 식별자
+_input_
 
-output
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| id                   | String  | `true`   | apple login 후 취득한 고유 식별자    |  
+
+
+_output_
 
 ```
 {

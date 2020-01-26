@@ -43,6 +43,31 @@ _output_
 
 ## 멤버
 
+### 멤버 정보 조회
+**GET /members**
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "memberId": 11,
+        "loginId": "sungjun",
+        "nickname": "test",
+        "loginService": "apple",
+        "age": 0,
+        "gender": 0,
+        "icon": "https://gravatar.com/avatar/eeb36c33632871e22a7614b79e7275a9?d=identicon",
+        "role": "member",
+        "disabled": 0,
+        "createdAt": "2020-01-26T05:50:09.000Z",
+        "updatedAt": "2020-01-26T06:40:33.000Z",
+        "deletedAt": null
+    }
+}
+```
+
 ### 멤버 정보 수정
 **PATCH /members**
 - PATCH로 동작하기 때문에 수정이 필요한 필드만 요청하시면 됩니다.

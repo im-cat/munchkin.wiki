@@ -139,6 +139,47 @@ _output_
 }
 ```
 
+### 멤버 팔로워 목록 조회
+**GET /members/followers**
+
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| start                | Integer |          | paging (default 0)              |
+| count                | Integer |          | paging (default 10)             |
+
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "total": 1,
+        "items": [
+            {
+                "memberId": 2,
+                "loginId": "sungjun2",
+                "nickname": "",
+                "loginService": "apple",
+                "age": 0,
+                "gender": 0,
+                "icon": "https://gravatar.com/avatar/fae3242f975d089c8512432e3f20df99?d=identicon",
+                "role": "member",
+                "disabled": 0,
+                "createdAt": "2020-01-26T10:28:48.000Z",
+                "updatedAt": "2020-01-26T10:28:48.000Z",
+                "deletedAt": null
+            }
+        ],
+        "start": 0,
+        "count": 10
+    }
+}
+```
+
+
 ### 멤버 좋아요 한 글 목록 조회
 **GET /members/wish-articles**
 

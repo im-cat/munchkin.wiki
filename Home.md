@@ -108,6 +108,14 @@ _output_
 }
 ```
 
+### 멤버 팔로잉
+**POST /members/:memberId/follow**
+* memberId: 팔로우 할 대상
+
+### 멤버 언팔로잉
+**DELETE /members/:memberId/follow**
+* memberId: 언팔로우 할 대상
+
 ## 아티클
 
 ### 아티클 생성

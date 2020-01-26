@@ -139,16 +139,19 @@ _output_
 }
 ```
 
-### 멤버 팔로워 목록 조회
-**GET /members/followers**
+### 멤버 팔로워, 팔로잉 목록 조회
+**GET /members/follow**
 
 _input_
 
 | Parameter            | Type    | Required | Description                     |
 | -------------------- | ------- | -------- | ------------------------------- |
+| type                 | String  | `true`   | follwer 또는 following           |
 | start                | Integer |          | paging (default 0)              |
 | count                | Integer |          | paging (default 10)             |
 
+- e.g. /members/follow?type=follower&start=0&count=10 // 팔로워 목록 조회
+- e.g. /members/follow?type=following&start=0&count=10 // 팔로잉 목록 조회
 
 _output_
 

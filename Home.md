@@ -183,7 +183,7 @@ _output_
 ```
 
 
-### 멤버 좋아요 한 글 목록 조회
+### 멤버 좋아요 아티클 목록 조회
 **GET /members/wish-articles**
 
 _input_

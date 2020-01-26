@@ -116,6 +116,42 @@ _output_
 **DELETE /members/:memberId/follow**
 * memberId: 언팔로우 할 대상
 
+### 멤버 좋아요 한 글 목록 조회
+**GET /members/wish-articles**
+
+_input_
+
+| Parameter            | Type    | Required | Description                     |
+| -------------------- | ------- | -------- | ------------------------------- |
+| start                | Integer |          | paging (default 0)              |
+| count                | Integer |          | paging (default 10)             |
+
+_output_
+
+```
+{
+    "status": "success",
+    "data": {
+        "items": [
+            {
+                "articleId": 2,
+                "memberId": 1,
+                "title": "테스트 제목",
+                "mainText": "테스트 본문 입니다",
+                "wishCount": 0,
+                "viewCount": 0,
+                "createdAt": "2020-01-19T06:16:25.000Z",
+                "updatedAt": "2020-01-19T06:16:25.000Z",
+                "deletedAt": null
+            },
+        ],
+        "total": 8,
+        "start": 0,
+        "count": 10
+    }
+}
+```
+
 ## 아티클
 
 ### 아티클 생성

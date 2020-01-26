@@ -41,6 +41,13 @@ _output_
 ### 로그아웃
 **DELETE /auth**
 
+## 멤버
+
+### 멤버 정보 수정
+**PATCH /members**
+
+_input_
+
 ## 아티클
 
 ### 아티클 생성

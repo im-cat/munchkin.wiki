@@ -112,9 +112,32 @@ _output_
 **POST /members/:memberId/follow**
 * memberId: 팔로우 할 대상
 
+_output_
+
+```
+{
+  "status": "success",
+  "data": {
+    "created": true
+  }
+}
+```
+
+
 ### 멤버 언팔로잉
 **DELETE /members/:memberId/follow**
 * memberId: 언팔로우 할 대상
+
+_output_
+
+```
+{
+  "status": "success",
+  "data": {
+    "deleted": true
+  }
+}
+```
 
 ### 멤버 좋아요 한 글 목록 조회
 **GET /members/wish-articles**
